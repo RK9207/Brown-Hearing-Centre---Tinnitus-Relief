@@ -717,6 +717,11 @@ body.dialog-open { overflow: hidden; }
 #next-steps .steps-request,#location .location__request{border-color:#fff;color:#fff;}
 #next-steps .steps-request:hover,#location .location__request:hover{background:#fff;color:var(--navy);border-color:#fff;}
 .dialog__phone{margin:-8px 0 20px;text-align:center;color:var(--navy);font-size:1rem;line-height:1.6;}
+
+/* Keep desktop header content closer together. */
+@media(min-width:1200px){
+ .site-header .container{max-width:calc(1180px + var(--gutter) * 2);}
+}
 </style>
 
 </head>
