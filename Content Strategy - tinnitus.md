@@ -146,3 +146,7 @@ Invite contact with the Victoria office about tinnitus concerns. Pair phone/requ
 Trace factual statements to the brief or research. Verify exact wording before quoting. Keep missing Step 2B research, actual ads, local capabilities, routing, reviews, local imagery and practical service details conspicuously marked until resolved. No public placeholder or invented substitute.
 
 Preserve approved section order and claims boundaries. Step 5 changes require explanation and approval. Builder selection is separate; do not begin implementation automatically.  
+
+## Approved QA copy — medical-care disclaimer
+
+User-approved screenshot request: add specific warning signs to the existing disclaimer. Copy: “Seek prompt medical evaluation if tinnitus is in one ear, pulses in time with your heartbeat, or occurs with sudden hearing loss or dizziness.” Retain the existing hearing-evaluation scope and physician guidance.

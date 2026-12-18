@@ -173,3 +173,7 @@ Visual arc: warm human opening → quiet service explanation → accountable loc
 This is the approved starting order. Step 5 may recommend sequencing, removals, additions or rebuilding after inspecting the actual draft. Explain consequential changes and obtain approval before implementation; do not silently override the strategy.
 
 These documents record the approved direction with factual dependencies open. Builder selection remains a separate user decision. Do not begin implementation, publication or Step 4 automatically.  
+
+## Approved QA decision — medical-care disclaimer
+
+The user requested the fix in the supplied QA screenshots. Update the existing disclaimer in `#help` to advise prompt medical evaluation for tinnitus in one ear, pulsing in time with the heartbeat, or tinnitus with sudden hearing loss or dizziness. Preserve the hearing-evaluation scope statement and section order. Affected files: `index(Tinnitus).html` and `Content Strategy - tinnitus.md`.
