@@ -193,3 +193,7 @@ Per the user-requested Samsung Galaxy Tab S8 fix (753 × 1037 CSS pixels), add 2
 ## Approved QA correction — tablet FAQ transition spacing
 
 Per the user-supplied Galaxy Tab S8 screenshot, reduce the gap between the visit CTA and FAQ heading at 600–1023px. Set the visit section bottom padding and FAQ top padding to 24px each (48px combined, previously 112px). Preserve other section spacing and phone/desktop layouts.
+
+## Approved QA correction — tablet hero heading width
+
+Per the user-supplied Galaxy Tab S8 screenshot, remove the hero heading’s 18ch width cap and balanced wrapping at 600–1023px. Let the heading use the padded panel width and wrap naturally, preserving its wording, size, and phone/desktop styles.
