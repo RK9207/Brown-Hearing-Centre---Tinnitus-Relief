@@ -633,3 +633,7 @@ Ordered by priority.
 - **Footer copyright:** `© current year {{location.name}} | All rights reserved.` (GHL merge field).
 - **Privacy Policy:** https://brownhearingcenters.com/privacy-policy/
 - **Google Reviews CTA:** "See All Our Google Reviews" → brief URL (place reference matches map embed).
+
+## Victoria office hours — QA update
+
+The user requested missing office hours. Add them to the contact panel and footer: Monday, Wednesday and Friday, 9 a.m.–noon and 1–4 p.m.; Tuesday, Thursday, Saturday and Sunday closed. Source: `RK9207/Brown-Hearing-Centers---Hearing-Loss-Hearing-Aids-`, `RESEARCH.md` §4, G2 user-supplied Victoria Google Business Profile screenshot; this supersedes the earlier missing-hours status for this office. These are office hours, not phone-answering hours. Preserve campaign phone and appointment request behavior.

@@ -372,6 +372,8 @@ ul, ol { margin: 0px; }
 .site-footer .footer__grid { display: grid; gap: 22px; align-items: center; }
 .site-footer .footer__logo { display: inline-flex; width: 200px; max-width: 100%; }
 .site-footer .footer__logo img { display: block; width: 100%; height: auto; }
+.site-footer .footer__details { text-align: center; }
+.site-footer .footer__hours { margin: 14px 0px 0px; font-size: 0.9375rem; line-height: 1.6; }
 .site-footer .footer__contact { font-style: normal; color: rgb(255, 255, 255); line-height: 1.6; }
 .site-footer .footer__contact strong { display: block; margin-bottom: 4px; }
 .site-footer .footer__address-line { display: block; }
@@ -1077,6 +1079,7 @@ body.dialog-open { overflow: hidden; }
           <address><strong>Victoria office</strong><br>5606 N Navarro St #200<br>Victoria, TX 77904</address>
         </li>
       </ul>
+      <div class="office-hours"><strong>Office hours</strong><br>Mon, Wed &amp; Fri: 9 a.m.–noon &amp; 1–4 p.m.<br>Closed Tue, Thu, Sat &amp; Sun.</div>
       <div class="actions">
         <a class="btn btn--light" href="tel:+13616051455"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call 361-605-1455</a>
         <button type="button" class="location__request" data-open-appointment><span>Request an Appointment</span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></button>
@@ -1145,12 +1148,15 @@ body.dialog-open { overflow: hidden; }
       <a class="footer__logo" href="https://brownhearingcenters.com/" aria-label="Brown Hearing Centers homepage">
         <img src="https://assets.cdn.filesafe.space/tiHIbXXZFe4aivLfJzFf/media/6ae22fde736386d0dc30abff.webp" alt="Brown Hearing Centers" width="500" height="184" loading="lazy">
       </a>
+      <div class="footer__details">
       <address class="footer__contact">
         <strong>Brown Hearing Centers, Victoria</strong>
         <span class="footer__address-line">5606 N Navarro St #200</span>
         <span class="footer__address-line">Victoria, TX 77904</span>
         <a href="tel:+13616051455">361-605-1455</a>
       </address>
+        <p class="footer__hours"><strong>Office hours</strong><br>Mon, Wed &amp; Fri: 9 a.m.–noon &amp; 1–4 p.m.<br>Closed Tue, Thu, Sat &amp; Sun.</p>
+      </div>
       <nav aria-label="Footer links">
         <ul class="footer__links">
           <li><a href="https://brownhearingcenters.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>

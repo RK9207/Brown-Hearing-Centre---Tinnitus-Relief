@@ -205,3 +205,7 @@ Per the user-supplied Galaxy S26 screenshot (360 × 780 CSS pixels), reduce the 
 ## Approved QA correction — first-name testimonial attributions
 
 The user requested first names only for written testimonials, with no surname or last initial. Display Pam, James and Mike in the existing review attributions and screen-reader labels; preserve the review wording and ratings. Apply the same first-name-only rule to future testimonial attributions.
+
+## Victoria office hours — QA update
+
+The user requested missing office hours. Add them to the contact panel and footer: Monday, Wednesday and Friday, 9 a.m.–noon and 1–4 p.m.; Tuesday, Thursday, Saturday and Sunday closed. Source: `RK9207/Brown-Hearing-Centers---Hearing-Loss-Hearing-Aids-`, `RESEARCH.md` §4, G2 user-supplied Victoria Google Business Profile screenshot; this supersedes the earlier missing-hours status for this office. These are office hours, not phone-answering hours. Preserve campaign phone and appointment request behavior.
