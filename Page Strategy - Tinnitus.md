@@ -197,3 +197,7 @@ Per the user-supplied Galaxy Tab S8 screenshot, reduce the gap between the visit
 ## Approved QA correction — tablet hero heading width
 
 Per the user-supplied Galaxy Tab S8 screenshot, remove the hero heading’s 18ch width cap and balanced wrapping at 600–1023px. Let the heading use the padded panel width and wrap naturally, preserving its wording, size, and phone/desktop styles.
+
+## Approved QA correction — mobile FAQ spacing and wrapping
+
+Per the user-supplied Galaxy S26 screenshot (360 × 780 CSS pixels), reduce the visit-to-FAQ gap on phones from 72px to 40px using 20px bottom/top section padding. Let the FAQ heading use its full width with natural wrapping. Apply below 600px; preserve tablet/desktop rules and accordion behavior.
