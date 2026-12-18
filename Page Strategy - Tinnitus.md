@@ -209,3 +209,7 @@ The user requested first names only for written testimonials, with no surname or
 ## Victoria office hours — QA update
 
 The user requested missing office hours. Add them to the contact panel and footer: Monday, Wednesday and Friday, 9 a.m.–noon and 1–4 p.m.; Tuesday, Thursday, Saturday and Sunday closed. Source: `RK9207/Brown-Hearing-Centers---Hearing-Loss-Hearing-Aids-`, `RESEARCH.md` §4, G2 user-supplied Victoria Google Business Profile screenshot; this supersedes the earlier missing-hours status for this office. These are office hours, not phone-answering hours. Preserve campaign phone and appointment request behavior.
+
+## Approved update — floating mobile call button
+
+The user requested that the bottom mobile bar look like a button. Give the persistent call CTA 16px side margins, 12px bottom spacing plus the device safe area, a 420px maximum width, 12px rounded corners, a border and shadow. Retain its 60px minimum height, campaign number, desktop hiding and dialog hiding; reserve enough bottom space for footer access.

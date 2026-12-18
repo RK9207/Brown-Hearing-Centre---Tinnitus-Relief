@@ -191,3 +191,7 @@ Per the user-supplied Galaxy Tab S8 screenshot, remove the hero heading’s 18ch
 ## Approved QA correction — mobile FAQ spacing and wrapping
 
 Per the user-supplied Galaxy S26 screenshot (360 × 780 CSS pixels), reduce the visit-to-FAQ gap on phones from 72px to 40px using 20px bottom/top section padding. Let the FAQ heading use its full width with natural wrapping. Apply below 600px; preserve tablet/desktop rules and accordion behavior.
+
+## Approved update — floating mobile call button
+
+The user requested that the bottom mobile bar look like a button. Give the persistent call CTA 16px side margins, 12px bottom spacing plus the device safe area, a 420px maximum width, 12px rounded corners, a border and shadow. Retain its 60px minimum height, campaign number, desktop hiding and dialog hiding; reserve enough bottom space for footer access.
