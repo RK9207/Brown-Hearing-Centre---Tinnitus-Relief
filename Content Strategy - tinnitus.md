@@ -158,3 +158,7 @@ Per the user-supplied QA screenshot, replace the opening definition in `#help` w
 ## Approved update — Google reviews link
 
 The user requested removal of the “See all Google reviews” link. Remove its link container from the reviews section; retain the testimonials and appointment/call actions.
+
+## Approved QA correction — first-name testimonial attributions
+
+The user requested first names only for written testimonials, with no surname or last initial. Display Pam, James and Mike in the existing review attributions and screen-reader labels; preserve the review wording and ratings. Apply the same first-name-only rule to future testimonial attributions.

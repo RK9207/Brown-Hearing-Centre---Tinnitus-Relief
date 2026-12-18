@@ -201,3 +201,7 @@ Per the user-supplied Galaxy Tab S8 screenshot, remove the hero heading’s 18ch
 ## Approved QA correction — mobile FAQ spacing and wrapping
 
 Per the user-supplied Galaxy S26 screenshot (360 × 780 CSS pixels), reduce the visit-to-FAQ gap on phones from 72px to 40px using 20px bottom/top section padding. Let the FAQ heading use its full width with natural wrapping. Apply below 600px; preserve tablet/desktop rules and accordion behavior.
+
+## Approved QA correction — first-name testimonial attributions
+
+The user requested first names only for written testimonials, with no surname or last initial. Display Pam, James and Mike in the existing review attributions and screen-reader labels; preserve the review wording and ratings. Apply the same first-name-only rule to future testimonial attributions.
