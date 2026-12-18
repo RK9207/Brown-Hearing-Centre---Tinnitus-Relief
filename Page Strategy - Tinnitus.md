@@ -181,3 +181,7 @@ The user requested the fix in the supplied QA screenshots. Update the existing d
 ## Approved QA correction — tinnitus definition
 
 Per the user-supplied QA screenshot, replace the opening definition in `#help` with: “Tinnitus is the perception of ringing, buzzing, or other sounds without an outside source.” Preserve the following sentence and existing layout.
+
+## Approved update — Google reviews link
+
+The user requested removal of the “See all Google reviews” link. Remove its link container from the reviews section; retain the testimonials and appointment/call actions.
