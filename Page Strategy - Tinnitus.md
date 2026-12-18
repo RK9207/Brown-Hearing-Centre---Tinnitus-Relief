@@ -177,3 +177,7 @@ These documents record the approved direction with factual dependencies open. Bu
 ## Approved QA decision — medical-care disclaimer
 
 The user requested the fix in the supplied QA screenshots. Update the existing disclaimer in `#help` to advise prompt medical evaluation for tinnitus in one ear, pulsing in time with the heartbeat, or tinnitus with sudden hearing loss or dizziness. Preserve the hearing-evaluation scope statement and section order. Affected files: `index(Tinnitus).html` and `Content Strategy - tinnitus.md`.
+
+## Approved QA correction — tinnitus definition
+
+Per the user-supplied QA screenshot, replace the opening definition in `#help` with: “Tinnitus is the perception of ringing, buzzing, or other sounds without an outside source.” Preserve the following sentence and existing layout.

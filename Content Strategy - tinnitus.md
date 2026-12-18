@@ -150,3 +150,7 @@ Preserve approved section order and claims boundaries. Step 5 changes require ex
 ## Approved QA copy — medical-care disclaimer
 
 User-approved screenshot request: add specific warning signs to the existing disclaimer. Copy: “Seek prompt medical evaluation if tinnitus is in one ear, pulses in time with your heartbeat, or occurs with sudden hearing loss or dizziness.” Retain the existing hearing-evaluation scope and physician guidance.
+
+## Approved QA correction — tinnitus definition
+
+Per the user-supplied QA screenshot, replace the opening definition in `#help` with: “Tinnitus is the perception of ringing, buzzing, or other sounds without an outside source.” Preserve the following sentence and existing layout.
