@@ -189,3 +189,7 @@ The user requested removal of the “See all Google reviews” link. Remove its 
 ## Approved QA correction — tablet hero alignment
 
 Per the user-requested Samsung Galaxy Tab S8 fix (753 × 1037 CSS pixels), add 24px inline padding to the hero panel at 600–1023px. The heading, location, copy, actions and rating share an inset edge; preserve phone and desktop styles.
+
+## Approved QA correction — tablet FAQ transition spacing
+
+Per the user-supplied Galaxy Tab S8 screenshot, reduce the gap between the visit CTA and FAQ heading at 600–1023px. Set the visit section bottom padding and FAQ top padding to 24px each (48px combined, previously 112px). Preserve other section spacing and phone/desktop layouts.
