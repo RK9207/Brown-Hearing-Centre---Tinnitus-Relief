@@ -175,3 +175,7 @@ Avoid repetitive cards, identical layouts, irrelevant imagery, excessive density
 Before later publication: populate verified review elements; confirm Victoria claims/call routing; preserve original embeds/links; inspect responsive map/form behavior; check keyboard/focus, zoom, narrow widths and contrast. None of these implementation checks is claimed complete now.
 
 Internal drafts may contain unmistakable missing-evidence notes; public output must not contain unresolved placeholders or invented substitutes. Consequential Step 5 section/narrative changes require explanation and approval. Builder approval remains separate; do not begin Step 4 automatically.  
+
+## Approved QA correction — tablet hero alignment
+
+Per the user-requested Samsung Galaxy Tab S8 fix (753 × 1037 CSS pixels), add 24px inline padding to the hero panel at 600–1023px. The heading, location, copy, actions and rating share an inset edge; preserve phone and desktop styles.

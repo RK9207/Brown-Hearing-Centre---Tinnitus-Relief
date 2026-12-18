@@ -185,3 +185,7 @@ Per the user-supplied QA screenshot, replace the opening definition in `#help` w
 ## Approved update — Google reviews link
 
 The user requested removal of the “See all Google reviews” link. Remove its link container from the reviews section; retain the testimonials and appointment/call actions.
+
+## Approved QA correction — tablet hero alignment
+
+Per the user-requested Samsung Galaxy Tab S8 fix (753 × 1037 CSS pixels), add 24px inline padding to the hero panel at 600–1023px. The heading, location, copy, actions and rating share an inset edge; preserve phone and desktop styles.
